@@ -35,6 +35,11 @@ type CustomsItemInput struct {
 	TariffNumber  string `json:"tariff_number,omitempty"`
 	ECCNEAR99     string `json:"eccn_ear99,omitempty"`
 	Metadata      string `json:"metadata,omitempty"`
+
+	SKUCode                  string `json:"sku_code,omitempty"`
+	ManufacturerCode         string `json:"manufacturer_code,omitempty"`
+	ManufacturerStandardCode string `json:"manufacturer_standard_code,omitempty"`
+	EUExemptCategory         bool   `json:"eu_exempt_category,omitempty"`
 }
 
 // See https://goshippo.com/docs/reference#customsitems
@@ -75,6 +80,7 @@ type CustomsDeclarationInput struct {
 	Metadata               string                 `json:"metadata,omitempty"`
 	Disclaimer             string                 `json:"disclaimer,omitempty"`
 	ExporterIdentification ExporterIdentification `json:"exporter_identification,omitempty"`
+	RecipientIsBusiness    bool                   `json:"recipient_is_business,omitempty"`
 }
 
 // See https://goshippo.com/docs/reference#customsdeclarations
